@@ -10,7 +10,6 @@ class Solution {
         for (int i = 0; i < s.length(); i++) {
             map2.put(s.charAt(i), map2.getOrDefault(s.charAt(i), 0) + 1);
             if (i - j + 1 == p.length()) {
-                System.out.println();
                 if (map.equals(map2)) {
                     result.add(j);
                 }
