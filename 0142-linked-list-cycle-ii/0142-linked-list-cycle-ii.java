@@ -12,13 +12,13 @@
 public class Solution {
     public ListNode detectCycle(ListNode head) {
         ListNode slow = head;
-        ListNode fast = head;
+        // ListNode fast = head;
         HashSet<ListNode> set = new HashSet();
 
-        while(fast != null && fast.next != null){
+        while(slow != null){
             set.add(slow);
             slow = slow.next;
-            fast = fast.next.next;
+            // fast = fast.next.next;
             if(set.contains(slow)){
                 return slow;
             }
