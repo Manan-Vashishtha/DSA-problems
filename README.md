@@ -33,6 +33,7 @@ Leetcode DSA problems
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1089-duplicate-zeros](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1089-duplicate-zeros) |
 | [1207-unique-number-of-occurrences](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1672-richest-customer-wealth](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1672-richest-customer-wealth) |
@@ -153,6 +154,7 @@ Leetcode DSA problems
 | [0367-valid-perfect-square](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -247,6 +249,7 @@ Leetcode DSA problems
 | [0567-permutation-in-string](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1695-maximum-erasure-value](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1695-maximum-erasure-value) |
 ## Stack
@@ -283,6 +286,7 @@ Leetcode DSA problems
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
