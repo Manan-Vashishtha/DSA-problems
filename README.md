@@ -314,6 +314,7 @@ Leetcode DSA problems
 | [0160-intersection-of-two-linked-lists](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0206-reverse-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0328-odd-even-linked-list) |
 ## Recursion
 |  |
 | ------- |
