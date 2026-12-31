@@ -36,6 +36,7 @@ Leetcode DSA problems
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1089-duplicate-zeros](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1089-duplicate-zeros) |
 | [1207-unique-number-of-occurrences](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1672-richest-customer-wealth) |
 | [1695-maximum-erasure-value](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1695-maximum-erasure-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -67,6 +68,7 @@ Leetcode DSA problems
 | [0771-jewels-and-stones](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
 | [1207-unique-number-of-occurrences](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1207-unique-number-of-occurrences) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1695-maximum-erasure-value](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1695-maximum-erasure-value) |
 ## Two Pointers
 |  |
@@ -155,6 +157,7 @@ Leetcode DSA problems
 | [0374-guess-number-higher-or-lower](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -251,6 +254,7 @@ Leetcode DSA problems
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1695-maximum-erasure-value](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1695-maximum-erasure-value) |
 ## Stack
 |  |
@@ -287,6 +291,7 @@ Leetcode DSA problems
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bracket Sequences
 |  |
 | ------- |
