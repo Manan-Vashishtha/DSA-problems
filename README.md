@@ -29,6 +29,7 @@ Leetcode DSA problems
 | [0643-maximum-average-subarray-i](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0713-subarray-product-less-than-k) |
 | [0877-stone-game](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0905-sort-array-by-parity) |
@@ -157,6 +158,7 @@ Leetcode DSA problems
 | [0367-valid-perfect-square](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bit Manipulation
@@ -252,6 +254,7 @@ Leetcode DSA problems
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -291,6 +294,7 @@ Leetcode DSA problems
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Manan-Vashishtha/DSA-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bracket Sequences
